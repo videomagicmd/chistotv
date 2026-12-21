@@ -48,6 +48,14 @@
   ol b, .card code { color:var(--text); }
   .card ol b { display:inline; font-size:inherit; margin:0; }
   code { word-break:break-all; }
+  details { background:var(--card); border:1px solid var(--line); border-radius:18px; padding:16px 20px; margin-bottom:12px; }
+  summary { cursor:pointer; font-weight:700; font-size:17px; list-style:none; display:flex; justify-content:space-between; gap:12px; }
+  summary::-webkit-details-marker { display:none; }
+  summary::after { content:"＋"; color:var(--mint); font-weight:700; }
+  details[open] summary::after { content:"−"; }
+  details p { color:var(--muted); margin:10px 0 0; }
+  .note { background:rgba(61,220,151,.08); border:1px solid rgba(61,220,151,.35); border-radius:14px; padding:14px 18px; color:var(--muted); margin-bottom:14px; }
+  .note b { color:var(--text); }
   code { background:#0b1530; border:1px solid var(--line); padding:2px 8px; border-radius:8px; font-size:15px; }
   .ios { display:flex; gap:16px; align-items:center; }
   .ios .i { font-size:34px; }
@@ -103,6 +111,52 @@
       </ol></div>
   </div>
   <p class="meta">Обновления программа находит и предлагает сама.</p>
+
+  <h2>Если появилось предупреждение</h2>
+  <div class="note">Это нормально. ЧистоТВ скачивается с этой страницы, а не из Google Play, поэтому Android на всякий случай переспрашивает. Программа ничего не делает без вашего ведома: она только слушает звук фильма и заглушает бранные слова.</div>
+
+  <details open><summary>«Установка из неизвестных источников запрещена»</summary>
+    <ol>
+      <li>В этом окне нажмите <b>«Настройки»</b>.</li>
+      <li>Включите переключатель <b>«Разрешить установку из этого источника»</b>.</li>
+      <li>Нажмите «Назад» и затем <b>«Установить»</b>.</li>
+    </ol>
+    <p>Разрешение даётся только браузеру (или Downloader), через который вы скачали файл. После установки его можно выключить обратно.</p>
+  </details>
+
+  <details><summary>«Заблокировано Play Защитой» или «Небезопасное приложение»</summary>
+    <ol>
+      <li>Нажмите <b>«Подробнее»</b> (или стрелку вниз ⌄).</li>
+      <li>Нажмите <b>«Всё равно установить»</b>.</li>
+      <li>Если спросит, отправить ли приложение на проверку, можно выбрать любой вариант.</li>
+    </ol>
+  </details>
+
+  <details><summary>Нет кнопки «Всё равно установить»</summary>
+    <ol>
+      <li>Откройте <b>Google Play</b> и нажмите на свой значок справа вверху.</li>
+      <li>Выберите <b>«Play Защита»</b>, затем шестерёнку справа вверху.</li>
+      <li>Выключите <b>«Проверять приложения с помощью Play Защиты»</b>.</li>
+      <li>Установите ЧистоТВ.</li>
+      <li>Вернитесь сюда же и <b>включите проверку обратно</b>.</li>
+    </ol>
+  </details>
+
+  <details><summary>Телевизор или приставка</summary>
+    <ol>
+      <li>Откройте <b>Настройки</b> → <b>Настройки устройства</b> → <b>Безопасность и ограничения</b> (или «Приложения» → «Безопасность»).</li>
+      <li>Откройте <b>«Неизвестные источники»</b> и включите <b>Downloader</b>.</li>
+      <li>Вернитесь в Downloader и установите программу. Если появится Play Защита, нажмите «Всё равно установить».</li>
+    </ol>
+    <p>Названия пунктов немного отличаются у разных телевизоров (Xiaomi, Sony, TCL, Philips), но путь похожий.</p>
+  </details>
+
+  <details><summary>Телефоны Xiaomi, Redmi, POCO</summary>
+    <ol>
+      <li>Может появиться своя проверка Xiaomi. Дождитесь окончания проверки.</li>
+      <li>Отметьте «Я понимаю риск» (если есть) и нажмите <b>«Установить»</b>.</li>
+    </ol>
+  </details>
 
   <h2>iPhone и iPad</h2>
   <div class="card ios"><div class="i">🍏</div><p style="margin:0;color:var(--muted)">Версия для iPhone и iPad готовится к выходу в App Store.</p></div>
